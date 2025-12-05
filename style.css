@@ -1,0 +1,152 @@
+/* =========================================
+   1. GLOBAIS E RESET
+   (Configurações da página inteira)
+   ========================================= */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    
+    color: #fff;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* =========================================
+   2. LAYOUT / CONTAINER PRINCIPAL
+   (O cartão que segura tudo)
+   ========================================= */
+.caixa-clima {
+    background: linear-gradient(180deg, #3d346b, #252044);
+    
+    width: 90%;  
+    max-width: 470px;
+    padding: 40px 35px;
+    border-radius: 20px;
+    text-align: center;
+    
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* =========================================
+   3. COMPONENTES DE BUSCA
+   (Input e Botão)
+   ========================================= */
+.busca {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.busca input {
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    color: #555;
+    padding: 10px 25px;
+    height: 50px;
+    border-radius: 30px;
+    flex: 1;
+    margin-right: 16px;
+    font-size: 18px;
+    
+    transition: all 0.3s ease-in-out;
+}
+
+.busca input:hover, 
+.busca input:focus {
+    box-shadow: 0 0 15px rgba(0, 254, 186, 0.4);
+    transform: scale(1.02);
+}
+
+.busca button {
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    
+    transition: all 0.3s ease;
+}
+
+.busca button:hover {
+    background-color: #c4fbf2;
+    transform: scale(1.1) rotate(10deg);
+}
+
+.busca button img {
+    width: 20px;
+    
+    filter: invert(0.6);
+    
+    transition: filter 0.3s ease;
+}
+
+.busca button:hover img {
+    filter: invert(1);
+}
+
+/* =========================================
+   4. ÁREA DE RESULTADOS (ESPECÍFICOS)
+   (Dados do clima, temperatura, detalhes)
+   ========================================= */
+.clima-dados {
+    margin-top: 40px;
+}
+
+.clima-dados h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.temp-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#temperatura {
+    font-size: 80px;
+    font-weight: bold;
+}
+
+#icone-clima {
+    width: 100px;
+}
+
+#descricao {
+    font-size: 22px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+.detalhes {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 30px;
+}
+
+.coluna {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.coluna img {
+    width: 30px;
+    margin-bottom: 10px;
+}
+
+.coluna span {
+    font-size: 20px;
+    font-weight: bold;
+}

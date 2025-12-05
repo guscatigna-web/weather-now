@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Previsão do Tempo</title>
+</head>
+<body>
+
+    <div class="caixa-clima">
+        <h2>Confira o Clima 🌦️</h2>
+        
+        <div class="busca">
+            <input type="text" id="cidade-input" placeholder="Digite uma cidade...">
+            <button id="botao-busca">
+                <img src="https://img.icons8.com/ios-glyphs/30/ffffff/search--v1.png" alt="Buscar">
+            </button>
+        </div>
+
+        <div class="clima-dados" id="resultado-clima" style="display: none;">
+            <h3 id="cidade">Cidade, BR</h3>
+            
+            <div class="temp-container">
+                <span id="temperatura">24</span>°C
+                <img id="icone-clima" src="" alt="Ícone do tempo">
+            </div>
+
+            <p id="descricao">Nublado</p>
+
+            <div class="detalhes">
+                <div class="coluna">
+                    <img src="https://img.icons8.com/ios/50/ffffff/humidity.png" width="20">
+                    <span id="umidade">50</span>%
+                    <p>Umidade</p>
+                </div>
+                <div class="coluna">
+                    <img src="https://img.icons8.com/ios/50/ffffff/wind--v1.png" width="20">
+                    <span id="vento">10</span> km/h
+                    <p>Vento</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
